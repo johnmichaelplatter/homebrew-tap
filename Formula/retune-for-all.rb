@@ -1,25 +1,25 @@
 class RetuneForAll < Formula
   desc "A performance-oriented microtonal MIDI retuner that can send multi-timbral or MPE midi, supports scala scl/kbm file import, and reads & writes YAML presets."
   homepage "https://github.com/johnmichaelplatter/retune-for-all"
-  version "0.1.1"
+  version "0.2.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/johnmichaelplatter/retune-for-all/releases/download/v0.1.1/retune-for-all-aarch64-apple-darwin.tar.xz"
-      sha256 "9fcd4e3d21be7335e7d17aea923d5c01fdcc7b4d0c68fd8a497dbf2798a57548"
+      url "https://github.com/johnmichaelplatter/retune-for-all/releases/download/v0.2.2/retune-for-all-aarch64-apple-darwin.tar.xz"
+      sha256 "7d688a9675e47f55b096fe4afa440573af4d8b6b128b2a522c221696d38231bb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/johnmichaelplatter/retune-for-all/releases/download/v0.1.1/retune-for-all-x86_64-apple-darwin.tar.xz"
-      sha256 "9cbae8b1ab0d20f5a0a98f57a92939daf2b685beb25cdca5e0d93e240530c1e0"
+      url "https://github.com/johnmichaelplatter/retune-for-all/releases/download/v0.2.2/retune-for-all-x86_64-apple-darwin.tar.xz"
+      sha256 "15f0170454acf84dc37d785f6fa878ccf666afaca72d4d771a71593ff86795a6"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/johnmichaelplatter/retune-for-all/releases/download/v0.1.1/retune-for-all-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "55b0bb26032af7193c3f9f5b92a14059ee4e4557969df87d18ff7b70c843f426"
+      url "https://github.com/johnmichaelplatter/retune-for-all/releases/download/v0.2.2/retune-for-all-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "0de3f62636aa28542444c6b327c514d7db572a3fdfcb58dbde1e2246951661f5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/johnmichaelplatter/retune-for-all/releases/download/v0.1.1/retune-for-all-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "5ec1eb1c4fb422e05df88b4c76bc9f4f5763b3b552571ef546871b6ee903e4cb"
+      url "https://github.com/johnmichaelplatter/retune-for-all/releases/download/v0.2.2/retune-for-all-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "8aa056b70898830324ce071acb48e9d0122538ac43557f0d53e577fa850ff00b"
     end
   end
   license "MIT"
@@ -48,10 +48,18 @@ class RetuneForAll < Formula
   end
 
   def install
-    bin.install "retune-for-all" if OS.mac? && Hardware::CPU.arm?
-    bin.install "retune-for-all" if OS.mac? && Hardware::CPU.intel?
-    bin.install "retune-for-all" if OS.linux? && Hardware::CPU.arm?
-    bin.install "retune-for-all" if OS.linux? && Hardware::CPU.intel?
+    if OS.mac? && Hardware::CPU.arm?
+      bin.install "retune-for-all"
+    end
+    if OS.mac? && Hardware::CPU.intel?
+      bin.install "retune-for-all"
+    end
+    if OS.linux? && Hardware::CPU.arm?
+      bin.install "retune-for-all"
+    end
+    if OS.linux? && Hardware::CPU.intel?
+      bin.install "retune-for-all"
+    end
 
     install_binary_aliases!
 
