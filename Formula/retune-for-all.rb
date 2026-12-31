@@ -1,25 +1,25 @@
 class RetuneForAll < Formula
   desc "A performance-oriented microtonal MIDI retuner that can send multi-timbral or MPE midi, supports scala scl/kbm file import, and reads & writes YAML presets."
   homepage "https://github.com/johnmichaelplatter/retune-for-all"
-  version "0.2.2"
+  version "0.2.4"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/johnmichaelplatter/retune-for-all/releases/download/v0.2.2/retune-for-all-aarch64-apple-darwin.tar.xz"
-      sha256 "7d688a9675e47f55b096fe4afa440573af4d8b6b128b2a522c221696d38231bb"
+      url "https://github.com/johnmichaelplatter/retune-for-all/releases/download/v0.2.4/retune-for-all-aarch64-apple-darwin.tar.xz"
+      sha256 "5b30cc01074aadd359bf698e3d3ddf9be043b20d1cd190b14dd76a3f7db45735"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/johnmichaelplatter/retune-for-all/releases/download/v0.2.2/retune-for-all-x86_64-apple-darwin.tar.xz"
-      sha256 "15f0170454acf84dc37d785f6fa878ccf666afaca72d4d771a71593ff86795a6"
+      url "https://github.com/johnmichaelplatter/retune-for-all/releases/download/v0.2.4/retune-for-all-x86_64-apple-darwin.tar.xz"
+      sha256 "c4bd2002084e5ffd83ad67ed05453f4c3eb7cc7d42fe6e9556cad8802aef13b2"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/johnmichaelplatter/retune-for-all/releases/download/v0.2.2/retune-for-all-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "0de3f62636aa28542444c6b327c514d7db572a3fdfcb58dbde1e2246951661f5"
+      url "https://github.com/johnmichaelplatter/retune-for-all/releases/download/v0.2.4/retune-for-all-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "df2398d50b5615dc56590c8ae2e0aa0f91d22dd37283359ce1ad42b649162a4b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/johnmichaelplatter/retune-for-all/releases/download/v0.2.2/retune-for-all-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "8aa056b70898830324ce071acb48e9d0122538ac43557f0d53e577fa850ff00b"
+      url "https://github.com/johnmichaelplatter/retune-for-all/releases/download/v0.2.4/retune-for-all-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "b90be6f1ef26cf3529c2cbd5e8d22b604256800606b892a7e136e5f4a9a54b65"
     end
   end
   license "MIT"
